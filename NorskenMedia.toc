@@ -1,6 +1,8 @@
-## Interface: 120000, 120001, 120005
-## Title: |cffe51039Norsken|r|cffb3b3b3Media|r
+## Interface: 120105, 120107
+## Title: |cff00ff96Norsken|r|cffb3b3b3Media|r
+## Group: NorskenCore
 ## Category: |cffe51039Norsken|r |cffb3b3b3Addons|r
+## IconTexture: Interface\AddOns\NorskenMedia\Media\Logo\LogoMedia.png
 ## Notes: Custom sounds
 ## Version: v12.0
 ## DefaultState: Enable
